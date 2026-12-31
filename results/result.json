@@ -1,0 +1,17 @@
+{
+ "name": "vla_minivla",
+ "group": "VLA_A",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "finite, repeatable, input-dependent",
+ "metric": "inference checks passed (finite, repeatable, input-dependent)",
+ "value": 3.0,
+ "chance": 3.0,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.298,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-31 16:42",
+ "notes": "MiniVLA (Belkhale & Sadigh 2024), Qwen2.5 0.5B Prismatic, LIBERO-90; weights Stanford-ILIAD/minivla-libero90-prismatic; code https://github.com/Stanford-ILIAD/openvla-mini; action shape (7,), first action [-0.0007, 0.4856, -0.1814, 0.0005, 0.0002, -0.0003, 0.0]; seed 777"
+}
